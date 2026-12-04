@@ -555,7 +555,7 @@
   dependencies:
     tslib "^2.5.0"
 
-"@hashlips-lab/art-engine@^2.0.0-alpha1":
+"@hashlips-lab/art-engine@^2.0.0-alpha7":
   version "2.0.0-alpha7"
   resolved "https://registry.yarnpkg.com/@hashlips-lab/art-engine/-/art-engine-2.0.0-alpha7.tgz#66cb44315f86ff744e30bf263bdd70b768ae9901"
   integrity sha512-84COX931yal2VnOqMybPm7ZWX0vedfNhKiG4dv42XuTesb86NHhvulKh6pnu8Ezyvs8ZcS3BlTTNLDJ51O/tGA==
